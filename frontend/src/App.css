@@ -1,0 +1,16 @@
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+body { background: #EFE9E1; font-size: 16px; }
+
+::selection { background: #0E7C7B; color: #fff; }
+
+button:focus-visible, a:focus-visible {
+  outline: 4px solid #0E7C7B;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
